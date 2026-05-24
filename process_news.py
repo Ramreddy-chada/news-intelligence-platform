@@ -17,7 +17,7 @@ class NewsBatchReport(BaseModel):
 def process_latest_news():
     # HARDCODING THE KEY: Direct client injection ensures Windows can't hide it
     # Replace the text inside the quotes with your live fresh key string (AIzaSy...)
-    client = genai.Client(api_key="AIzaSyDwMTIMbXM2RWk5rG1LajPA1pE8bJQv4ng")
+    client = genai.Client(api_key="Secret Api key")
     
     search_path = os.path.join("storage", "raw-news-data-lake", "*.json")
     files = glob.glob(search_path)
