@@ -22,7 +22,7 @@ A production-grade, end-to-end Python pipeline that ingests unstructured tech in
 
 ### 1. Clone the Workspace & Initialize Environment
 ```bash
-git clone [https://github.com/YOUR_USERNAME/news-intelligence-platform.git](https://github.com/YOUR_USERNAME/news-intelligence-platform.git)
+git clone [https://github.com/Ramreddy-chada/news-intelligence-platform.git](https://github.com/Ramreddy-chada/news-intelligence-platform.git)
 cd news-intelligence-platform
 python -m venv venv
 source venv/bin/activate  # On Windows use: venv\Scripts\activate
