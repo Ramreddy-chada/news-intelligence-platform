@@ -1,0 +1,49 @@
+{
+    "processed_articles": [
+        {
+            "title": "On The <dl> (2021)",
+            "summary": "This article, discussing the HTML <dl> tag, highlights the ongoing relevance of foundational web technologies and semantic web design principles within the tech industry.",
+            "sentiment_score": 0.1,
+            "key_entities": [
+                "HTML",
+                "Web Development"
+            ]
+        },
+        {
+            "title": "My two-part desk setup",
+            "summary": "This personal account of a desk setup reflects trends in ergonomic office solutions and the increasing customization of personal computing environments in the tech world.",
+            "sentiment_score": 0.0,
+            "key_entities": [
+                "Workstation Technology"
+            ]
+        },
+        {
+            "title": "It's time to talk about my writerdeck",
+            "summary": "An article about a \"writerdeck\" suggests an emerging trend in niche hardware or custom software solutions tailored for specific professional roles, like content creation, influencing specialized tech markets.",
+            "sentiment_score": 0.0,
+            "key_entities": [
+                "Writerdeck",
+                "Content Creation Tools"
+            ]
+        },
+        {
+            "title": "Reverse engineering circuitry in a Spacelab computer from 1980",
+            "summary": "This exploration of vintage Spacelab computer hardware demonstrates the enduring value of understanding historical computing architectures and their impact on modern technological advancements.",
+            "sentiment_score": 0.2,
+            "key_entities": [
+                "Spacelab",
+                "NASA",
+                "Computer Hardware"
+            ]
+        },
+        {
+            "title": "Texas woman arrested for Facebook post about town water quality",
+            "summary": "This incident highlights the critical and complex challenges tech companies, particularly social media platforms, face regarding content moderation, freedom of speech, and user legal rights.",
+            "sentiment_score": -0.7,
+            "key_entities": [
+                "Facebook",
+                "Social Media Platforms"
+            ]
+        }
+    ]
+}

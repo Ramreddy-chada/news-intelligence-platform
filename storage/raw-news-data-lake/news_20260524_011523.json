@@ -1,0 +1,133 @@
+{
+    "status": "ok",
+    "feed": {
+        "url": "https://news.ycombinator.com/rss",
+        "title": "Hacker News",
+        "link": "https://news.ycombinator.com/",
+        "author": "",
+        "description": "Links for the intellectually curious, ranked by readers.",
+        "image": ""
+    },
+    "items": [
+        {
+            "title": "On The &lt;dl&gt; (2021)",
+            "pubDate": "2026-05-23 13:03:43",
+            "link": "https://benmyers.dev/blog/on-the-dl/",
+            "guid": "a0f280628b7ec7cb52177502e08b95f0",
+            "author": "",
+            "thumbnail": "",
+            "description": "<a href=\"https://news.ycombinator.com/item?id=48247325\">Comments</a>",
+            "content": "<a href=\"https://news.ycombinator.com/item?id=48247325\">Comments</a>",
+            "enclosure": {},
+            "categories": []
+        },
+        {
+            "title": "My two-part desk setup",
+            "pubDate": "2026-05-20 21:21:14",
+            "link": "https://arslan.io/2025/11/18/my-two-part-desk-setup/",
+            "guid": "ad91ff7c395ac2ba549349e8d648ab41",
+            "author": "",
+            "thumbnail": "",
+            "description": "<a href=\"https://news.ycombinator.com/item?id=48214311\">Comments</a>",
+            "content": "<a href=\"https://news.ycombinator.com/item?id=48214311\">Comments</a>",
+            "enclosure": {},
+            "categories": []
+        },
+        {
+            "title": "It's time to talk about my writerdeck",
+            "pubDate": "2026-05-23 18:45:37",
+            "link": "https://veronicaexplains.net/my-first-writerdeck/",
+            "guid": "4207c8c4bdcf0961bb055fd4fe68b9ff",
+            "author": "",
+            "thumbnail": "",
+            "description": "<a href=\"https://news.ycombinator.com/item?id=48250144\">Comments</a>",
+            "content": "<a href=\"https://news.ycombinator.com/item?id=48250144\">Comments</a>",
+            "enclosure": {},
+            "categories": []
+        },
+        {
+            "title": "Reverse engineering circuitry in a Spacelab computer from 1980",
+            "pubDate": "2026-05-23 16:24:50",
+            "link": "https://www.righto.com/2026/05/reverse-engineering-spacelab-computer.html",
+            "guid": "361071866ac5ba880734a9d39249d49a",
+            "author": "",
+            "thumbnail": "",
+            "description": "<a href=\"https://news.ycombinator.com/item?id=48248954\">Comments</a>",
+            "content": "<a href=\"https://news.ycombinator.com/item?id=48248954\">Comments</a>",
+            "enclosure": {},
+            "categories": []
+        },
+        {
+            "title": "Texas woman arrested for Facebook post about town water quality",
+            "pubDate": "2026-05-23 18:02:42",
+            "link": "https://reclaimthenet.org/texas-woman-arrested-for-facebook-post-about-town-water-quality",
+            "guid": "30bfc5a1b7782b917cf661ea6a8fdce8",
+            "author": "",
+            "thumbnail": "",
+            "description": "<a href=\"https://news.ycombinator.com/item?id=48249747\">Comments</a>",
+            "content": "<a href=\"https://news.ycombinator.com/item?id=48249747\">Comments</a>",
+            "enclosure": {},
+            "categories": []
+        },
+        {
+            "title": "Hengefinder: Finding When the Sun Aligns with Your Street",
+            "pubDate": "2026-05-22 20:39:42",
+            "link": "https://victoriaritvo.com/blog/hengefinder/",
+            "guid": "5feac29e96c00dbdbd1d9d38d292ef64",
+            "author": "",
+            "thumbnail": "",
+            "description": "<a href=\"https://news.ycombinator.com/item?id=48241335\">Comments</a>",
+            "content": "<a href=\"https://news.ycombinator.com/item?id=48241335\">Comments</a>",
+            "enclosure": {},
+            "categories": []
+        },
+        {
+            "title": "z386: An Open-Source 80386 Built Around Original Microcode",
+            "pubDate": "2026-05-23 14:25:30",
+            "link": "https://nand2mario.github.io/posts/2026/z386/",
+            "guid": "641dd55ede00e4fc36fd935d658726c6",
+            "author": "",
+            "thumbnail": "",
+            "description": "<a href=\"https://news.ycombinator.com/item?id=48248014\">Comments</a>",
+            "content": "<a href=\"https://news.ycombinator.com/item?id=48248014\">Comments</a>",
+            "enclosure": {},
+            "categories": []
+        },
+        {
+            "title": "Green card seekers must leave U.S. to apply, Trump administration says",
+            "pubDate": "2026-05-22 21:27:12",
+            "link": "https://www.nytimes.com/2026/05/22/us/politics/green-card-changes-trump.html",
+            "guid": "358211a39f012ee8ef0c47a08cbf01f1",
+            "author": "",
+            "thumbnail": "",
+            "description": "<a href=\"https://news.ycombinator.com/item?id=48241890\">Comments</a>",
+            "content": "<a href=\"https://news.ycombinator.com/item?id=48241890\">Comments</a>",
+            "enclosure": {},
+            "categories": []
+        },
+        {
+            "title": "80386 Microcode Disassembled",
+            "pubDate": "2026-05-23 12:11:43",
+            "link": "https://www.reenigne.org/blog/80386-microcode-disassembled/",
+            "guid": "5ef1f579bde7a35ec6186faa41f7327b",
+            "author": "",
+            "thumbnail": "",
+            "description": "<a href=\"https://news.ycombinator.com/item?id=48247004\">Comments</a>",
+            "content": "<a href=\"https://news.ycombinator.com/item?id=48247004\">Comments</a>",
+            "enclosure": {},
+            "categories": []
+        },
+        {
+            "title": "PHP's Oddities",
+            "pubDate": "2026-05-19 20:41:48",
+            "link": "https://flowtwo.io/post/php%27s-oddities",
+            "guid": "aec2a16470d06286af22a4badf898e68",
+            "author": "",
+            "thumbnail": "",
+            "description": "<a href=\"https://news.ycombinator.com/item?id=48199314\">Comments</a>",
+            "content": "<a href=\"https://news.ycombinator.com/item?id=48199314\">Comments</a>",
+            "enclosure": {},
+            "categories": []
+        }
+    ]
+}
